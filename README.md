@@ -1,5 +1,8 @@
 # SQL-Data-Warehouse-Project
 Building a modern SQL Data Warehouse using SQL Server, implementing Medallion Architecture (Bronze, Silver and Gold layers), ETL processes, data cleaning and dimensional modelling for analytics.
+## Project Overview
+
+This project focuses on building a SQL-based data warehouse by bringing data from CRM and ERP systems into one place. It covers data loading, cleaning, transformation and organizing data into a structure that can be used for business analysis and reporting.
 ## Project Structure
 
 The project is divided into three main data layers:
@@ -28,9 +31,7 @@ sql-data-warehouse-project/
 │
 └── 04_tests/
 ```
-## Project Overview
 
-This project focuses on building a SQL-based data warehouse by bringing data from CRM and ERP systems into one place. It covers data loading, cleaning, transformation and organizing data into a structure that can be used for business analysis and reporting.
 ## Project Requirements
 
 - Import data from CRM and ERP source files.
