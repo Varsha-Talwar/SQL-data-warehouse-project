@@ -7,21 +7,27 @@ The project is divided into three main data layers:
 - **Bronze:** Stores the raw data from source systems.
 - **Silver:** Cleans and prepares the data.
 - **Gold:** Organizes the processed data for analysis and reporting.
+## Repository Structure
+
+```text
 sql-data-warehouse-project/
 │
-├── datasets/
+├── 00_setup/
+│
+├── 01_datasets/
 │   ├── source_crm/
 │   └── source_erp/
 │
-├── docs/
+├── 02_docs/
 │
-├── scripts/
+├── 03_scripts/
 │   ├── init_database.sql
 │   ├── bronze/
 │   ├── silver/
 │   └── gold/
 │
-└── tests/
+└── 04_tests/
+```
 ## Project Overview
 
 This project focuses on building a SQL-based data warehouse by bringing data from CRM and ERP systems into one place. It covers data loading, cleaning, transformation and organizing data into a structure that can be used for business analysis and reporting.
